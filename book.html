@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Feane Navigation</title>
+</head>
+<body>
+      <nav class="navbar1">
+  <div class="logo">Feane</div>
+
+  <!-- Hamburger Toggle -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">
+    <span></span>
+  </label>
+
+  <!-- Desktop Menu -->
+  <ul class="nav-links">
+    <li><a href="home.html">HOME</a></li>
+    <li><a href="menu.html">MENU</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="book.html">BOOK TABLE</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <i class="fas fa-user"></i>
+    <i class="fas fa-shopping-cart"></i>
+    <i class="fas fa-search"></i>
+  </div>
+
+  <a href="#order" class="order-btn">Order Online</a>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#menu">MENU</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#book">BOOK TABLE</a></li>
+    </ul>
+    <div class="mobile-icons">
+      <i class="fas fa-user"></i>
+      <i class="fas fa-shopping-cart"></i>
+      <i class="fas fa-search"></i>
+    </div>
+    <a href="#order" class="order-btn">Order Online</a>
+  </div>
+</nav>
+  
+    
+  <section id="book" class="booking-section">
+    <div class="form-container">
+        <h2>Book A Table</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="email" placeholder="Your Email" required>
+            <select required>
+                <option value="" disabled selected>How many persons?</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 Persons</option>
+                <option value="3">3 Persons</option>
+                <option value="4">4 Persons</option>
+                <option value="5">5+ Persons</option>
+            </select>
+            <input type="date" required>
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+    <div class="map-container">
+        <!-- Replace with your working Google Maps iframe -->
+         <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60966.21483097573!2d80.10923516043587!3d17.248433028134784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3459d0d5cf738d%3A0xe18da4ae6d89da01!2sKhammam%2C%20Telangana!5e0!3m2!1sen!2sin!4v1754849371767!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+ <footer class="footer">
+        <div class="footer-container">
+            
+            <!-- Contact Us -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Location</p>
+                <p><i class="fas fa-phone"></i> Call +91 9010112814</p>
+                <p><i class="fas fa-envelope"></i> ganeshkanneboina16@gmail.com</p>
+            </div>
+
+            <!-- Feane -->
+            <div class="footer-section">
+                <h3>Feane</h3>
+                <p>Necessary, making this the first true generator on the Internet.  
+                   It uses a dictionary of over 200 Latin words, combined with</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Everyday</p>
+                <p>10.00 Am - 10.00 Pm</p>
+            </div>
+        </div>
+
+        <!-- Bottom Text -->
+        <div class="footer-bottom">
+            <p>© 2025 All Rights Reserved By Free Html Templates</p>
+            <p>© Distributed By ThemeWagon</p>
+        </div>
+    </footer>
+
+</body>
+</html>

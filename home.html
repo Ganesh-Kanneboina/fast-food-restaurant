@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feane Navigation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <nav class="navbar">
+  <div class="logo">Feane</div>
+
+  <!-- Hamburger Toggle -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">
+    <span></span>
+  </label>
+
+  <!-- Desktop Menu -->
+  <ul class="nav-links">
+    <li><a href="#home">HOME</a></li>
+    <li><a href="menu.html">MENU</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="book.html">BOOK TABLE</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <i class="fas fa-user"></i>
+    <i class="fas fa-shopping-cart"></i>
+    <i class="fas fa-search"></i>
+  </div>
+
+  <a href="#order" class="order-btn">Order Online</a>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#menu">MENU</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#book">BOOK TABLE</a></li>
+    </ul>
+    <div class="mobile-icons">
+      <i class="fas fa-user"></i>
+      <i class="fas fa-shopping-cart"></i>
+      <i class="fas fa-search"></i>
+    </div>
+    <a href="#order" class="order-btn">Order Online</a>
+  </div>
+</nav>
+
+
+  <!-- HERO SECTION -->
+  <div id="home" class="bg-container">
+    <!-- Radio Buttons -->
+    <input type="radio" name="slide" id="slide1" checked>
+    <input type="radio" name="slide" id="slide2">
+    <input type="radio" name="slide" id="slide3">
+
+    <!-- Content -->
+    <div class="hero-wrapper">
+      <div class="slide s1">
+        <h1>Fast Food Restaurant</h1>
+        <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore.</p>
+        <a href="#" class="hero-btn">Order Now</a>
+      </div>
+      <div class="slide s2">
+        <h1>Fast Food Restaurant</h1>
+        <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore.</p>
+        <a href="#" class="hero-btn">Order Now</a>
+      </div>
+      <div class="slide s3">
+        <h1>Fast Food Restaurant</h1>
+        <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore.</p>
+        <a href="#" class="hero-btn">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div class="hero-dots">
+      <label for="slide1" class="dot"></label>
+      <label for="slide2" class="dot"></label>
+      <label for="slide3" class="dot"></label>
+    </div>
+  </div>
+
+
+  <br> <br> <br> <br>
+    <div class="offers-container">
+    <div class="offer-card">
+      <div class="offer-img">
+        <img src="./o1.jpg" alt="Burger Offer">
+      </div>
+      <div class="offer-content">
+        <h3>Tasty Thursdays</h3>
+        <p class="discount">20% <span>Off</span></p>
+        <a href="#" class="order-btn">Order Now <i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+    <div class="offer-card">
+      <div class="offer-img">
+        <img src="./o2.jpg" alt="Pizza Offer">
+      </div>
+      <div class="offer-content">
+        <h3>Pizza Days</h3>
+        <p class="discount">15% <span>Off</span></p>
+        <a href="#" class="order-btn">Order Now <i class="fas fa-shopping-cart"></i></a>
+      </div>
+    </div>
+  </div>
+
+<section id="menu">
+   <div class="menu"> Our Menu </div >
+     <main class="menu-section">
+
+       <!-- Inputs first (hidden) -->
+          <input type="radio" name="category" id="all" checked>
+          <input type="radio" name="category" id="burger">
+          <input type="radio" name="category" id="pizza">
+          <input type="radio" name="category" id="pasta">
+          <input type="radio" name="category" id="fries">
+          
+          <!-- Visible buttons -->
+          <div class="category-filters">
+            <label for="all">All</label>
+            <label for="burger">Burger</label>
+            <label for="pizza">Pizza</label>
+            <label for="pasta">Pasta</label>
+            <label for="fries">Fries</label>
+</div>
+
+       
+<div class="menu-items">
+
+  <!-- Pizza Items -->
+  <div class="menu-card" data-category="pizza">
+    <div class="imgBox">
+      <img src="./f1.png" alt="Delicious Pizza">
+    </div>
+    <div class="item1">
+      <h3>Delicious Pizza</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$20</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-category="pizza">
+    <div class="imgBox">
+      <img src="./f3.png" alt="Delicious Pizza">
+    </div>
+    <div class="item3">
+      <h3>Delicious Pizza</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-category="pizza">
+    <div class="imgBox">
+      <img src="./f6.png" alt="Delicious Pizza">
+    </div>
+    <div class="item3">
+      <h3>Delicious Pasta</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Burger Items -->
+  <div class="menu-card" data-category="burger">
+    <div class="imgBox">
+      <img src="./f2.png" alt="Delicious Burger">
+    </div>
+    <div class="item2">
+      <h3>Delicious Burger</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$15</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-category="burger">
+    <div class="imgBox">
+      <img src="./f7.png" alt="Tasty Burger">
+    </div>
+    <div class="item3">
+      <h3>Tasty Burger</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-category="burger">
+    <div class="imgBox">
+      <img src="./f8.png" alt="Tasty Burger">
+    </div>
+    <div class="item3">
+      <h3>Tasty Burger</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pasta Items -->
+  <div class="menu-card" data-category="pasta">
+    <div class="imgBox">
+      <img src="./f4.png" alt="Delicious Pasta">
+    </div>
+    <div class="item3">
+      <h3>Delicious Pasta</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card" data-category="pasta">
+    <div class="imgBox">
+      <img src="./f9.png" alt="Delicious Pasta">
+    </div>
+    <div class="item3">
+      <h3>Delicious Pasta</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fries Items -->
+  <div class="menu-card" data-category="fries">
+    <div class="imgBox">
+      <img src="./f5.png" alt="French Fries">
+    </div>
+    <div class="item3">
+      <h3>French Fries</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="card-footer">
+        <span>$17</span>
+        <button><i class="fas fa-shopping-cart"></i></button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</main>
+</section>
+
+
+<div style="text-align: center;">
+  <div class="view-more">View More</div>
+</div>
+
+
+
+<section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="./Screenshot 2025-08-10 232659.png" alt="Burger Image">
+            </div>
+            <div class="about-content">
+                <h2>We Are Feane</h2>
+                <p>
+                    There are many variations of passages of Lorem Ipsum available, but the 
+                    majority have suffered alteration in some form, by injected humour, or 
+                    randomised words which don't look even slightly believable. If you are 
+                    going to use a passage of Lorem Ipsum, you need to be sure there isn't 
+                    anything embarrassing hidden in the middle of text.
+                </p>
+                <div class="btn-container">
+                    <a href="#" class="view-more">Read More</a>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+  <section id="book" class="booking-section">
+    <div class="form-container">
+        <h2>Book A Table</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="email" placeholder="Your Email" required>
+            <select required>
+                <option value="" disabled selected>How many persons?</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 Persons</option>
+                <option value="3">3 Persons</option>
+                <option value="4">4 Persons</option>
+                <option value="5">5+ Persons</option>
+            </select>
+            <input type="date" required>
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+    <div class="map-container">
+        <!-- Replace with your working Google Maps iframe -->
+         <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60966.21483097573!2d80.10923516043587!3d17.248433028134784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3459d0d5cf738d%3A0xe18da4ae6d89da01!2sKhammam%2C%20Telangana!5e0!3m2!1sen!2sin!4v1754849371767!5m2!1sen!2sin" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+<section class="testimonials">
+    <h2 class="section-title">What Says Our Customers</h2>
+    <div class="testimonial-container">
+
+        <div class="testimonial-item">
+            <div class="testimonial-box">
+                <p>I’m always impressed by how quickly my order is prepared without compromising quality. The burgers are juicy, fries are perfectly crispy, and everything tastes fresh. The staff is friendly and attentive, making every visit a pleasant experience. Definitely my go-to place for a quick, delicious meal!</p>
+                <h3>Eswara Prasad</h3>
+                <span>Megharaju</span>
+            </div>
+            <div class="testimonial-img">
+                <img src="./WhatsApp Image 2025-08-14 at 17.02.33_f850f1d0.jpg" alt="eswara">
+            </div>
+        </div>
+        <div class="testimonial-item">
+            <div class="testimonial-box">
+                <p>This restaurant serves the kind of food that makes you happy after a long day. The aroma hits you as soon as you walk in, and the flavors never disappoint. Portions are generous, prices are fair, and the menu has something for everyone. Highly recommended for anyone craving classic fast food done right.</p>
+                <h3>Madhav Rao</h3>
+                <span>Thokala</span>
+            </div>
+            <div class="testimonial-img">
+                <img src="./WhatsApp Image 2025-08-14 at 17.03.16_95eccc64.jpg" alt="madhav">
+            </div>
+        </div>
+
+        <div class="testimonial-item">
+            <div class="testimonial-box">
+                <p>Every time I come here, the food is consistently tasty and served hot. The buns are soft, patties flavorful, and toppings fresh. Even when they’re busy, service is quick and polite. It’s rare to find a fast-food spot that cares this much about both taste and customer service.</p>
+                <h3>Ganesh</h3>
+                <span>Kanneboina</span>
+            </div>
+            <div class="testimonial-img">
+                <img src="./IMG_20211028_213859.jpg" alt="ganesh">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="testimonial-nav">
+        <button>&lt;</button>
+        <button>&gt;</button>
+    </div>
+</section>
+ <footer class="footer">
+        <div class="footer-container">
+            
+            <!-- Contact Us -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Location</p>
+                <p><i class="fas fa-phone"></i> Call +91 9010112814</p>
+                <p><i class="fas fa-envelope"></i> ganeshkanneboina16@gmail.com</p>
+            </div>
+
+            <!-- Feane -->
+            <div class="footer-section">
+                <h3>Feane</h3>
+                <p>Necessary, making this the first true generator on the Internet.  
+                   It uses a dictionary of over 200 Latin words, combined with</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Everyday</p>
+                <p>10.00 Am - 10.00 Pm</p>
+            </div>
+        </div>
+
+        <!-- Bottom Text -->
+        <div class="footer-bottom">
+            <p>© 2025 All Rights Reserved By Free Html Templates</p>
+            <p>© Distributed By ThemeWagon</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
